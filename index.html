@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maincrafts | Build the Future</title>
+    
+    <!-- Google Fonts: Outfit & Plus Jakarta Sans -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;700;800&family=Plus+Jakarta+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Link to External CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Header & Navigation -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <i class="fa-solid fa-layer-group"></i> Main<span>crafts</span>
+            </a>
+
+            <!-- Pure CSS Mobile Menu Toggle -->
+            <input type="checkbox" id="menu-toggle" class="menu-toggle">
+            <label for="menu-toggle" class="hamburger">
+                <i class="fa-solid fa-bars"></i>
+            </label>
+
+            <nav class="nav-links">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="#contact">Contact</a>
+                <a href="#contact" class="nav-cta">Get Started</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <!-- Decorative Floating Shapes -->
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+
+        <div class="container hero-content">
+            <span class="badge"><i class="fa-solid fa-sparkles"></i> Next-Gen Digital Craftsmanship</span>
+            <h1>Design, Build & Scale with <span class="gradient-text">Maincrafts</span></h1>
+            <p class="tagline">
+                We turn ambitious ideas into sleek, high-performance digital experiences. 
+                Clean code, modern aesthetics, and seamless responsiveness built for the modern web.
+            </p>
+            <div class="hero-buttons">
+                <a href="#features" class="btn btn-primary">Join Now <i class="fa-solid fa-arrow-right"></i></a>
+                <a href="#about" class="btn btn-secondary">Explore More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <div class="section-header">
+                <h2>Why Choose <span class="gradient-text">Maincrafts?</span></h2>
+                <p>Everything you need to craft a standout presence on the web.</p>
+            </div>
+
+            <div class="features-grid">
+                <!-- Card 1 -->
+                <article class="feature-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-code"></i>
+                    </div>
+                    <h3>Clean Architecture</h3>
+                    <p>Semantic HTML5 and modular CSS3 crafted for readability, accessibility, and effortless scalability.</p>
+                </article>
+
+                <!-- Card 2 -->
+                <article class="feature-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-mobile-screen-button"></i>
+                    </div>
+                    <h3>Fully Responsive</h3>
+                    <p>Fluid layouts and smart media queries ensure your site looks pixel-perfect on phones, tablets, and desktops.</p>
+                </article>
+
+                <!-- Card 3 -->
+                <article class="feature-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-wand-magic-sparkles"></i>
+                    </div>
+                    <h3>Modern Aesthetics</h3>
+                    <p>Curated typography, balanced pastel gradients, and subtle micro-interactions that captivate visitors.</p>
+                </article>
+
+                <!-- Card 4 -->
+                <article class="feature-card">
+                    <div class="icon-box">
+                        <i class="fa-solid fa-bolt"></i>
+                    </div>
+                    <h3>Blazing Fast</h3>
+                    <p>Lightweight, zero-bloat styling engineered for instant load times and buttery-smooth transitions.</p>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container about-grid">
+            <div class="about-text">
+                <h2>Built for Creators & <span class="gradient-text">Innovators</span></h2>
+                <p>
+                    At Maincrafts, we believe great web development is where engineering precision meets visual storytelling. 
+                    Whether you're launching a tech startup or building a personal portfolio, our focus is on creating intuitive 
+                    interfaces that leave a lasting first impression.
+                </p>
+                <ul class="about-list">
+                    <li><i class="fa-solid fa-circle-check"></i> Mobile-first responsive design</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Pure CSS hover animations & transitions</li>
+                    <li><i class="fa-solid fa-circle-check"></i> Portfolio-ready semantic structure</li>
+                </ul>
+            </div>
+            <div class="about-stats">
+                <div class="stat-card">
+                    <h3>99.9%</h3>
+                    <p>Performance Score</p>
+                </div>
+                <div class="stat-card">
+                    <h3>100%</h3>
+                    <p>Responsive Grid</p>
+                </div>
+                <div class="stat-card">
+                    <h3>0 KB</h3>
+                    <p>JavaScript Needed</p>
+                </div>
+                <div class="stat-card">
+                    <h3>24/7</h3>
+                    <p>Creative Support</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-card">
+                <h2>Ready to Build Something <span class="gradient-text">Amazing?</span></h2>
+                <p>Have a project in mind or want to collaborate? Reach out to our team directly.</p>
+                <div class="contact-actions">
+                    <a href="mailto:hr@maincrafts.com" class="btn btn-primary">
+                        <i class="fa-solid fa-envelope"></i> hr@maincrafts.com
+                    </a>
+                    <a href="https://www.maincrafts.com" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">
+                        <i class="fa-solid fa-globe"></i> www.maincrafts.com
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-content">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <i class="fa-solid fa-layer-group"></i> Main<span>crafts</span>
+                </a>
+                <p>Crafting modern digital experiences with clean code and bold design.</p>
+            </div>
+
+            <div class="footer-links">
+                <a href="#home">Home</a>
+                <a href="#features">Features</a>
+                <a href="#about">About</a>
+                <a href="mailto:hr@maincrafts.com">Contact</a>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Maincrafts (www.maincrafts.com). All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
